@@ -8,6 +8,12 @@ class TestErisRubyBackend < Minitest::Test
   end
 
   def test_it_does_something_useful
-    assert false
+    begin
+      s = ErisRubyBackend.new_server(8899)
+      s.run_server(8899)
+      s.kill_server
+    rescue StandardError => e
+      assert false
+    end
   end
 end

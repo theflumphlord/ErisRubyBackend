@@ -8,6 +8,10 @@ gemspec
 gem "irb"
 gem "rake", "~> 13.0"
 
+gem "extlz4"
+
 gem "minitest", "~> 5.16"
 
 gem "rubocop", "~> 1.21"
+
+gem "base64"

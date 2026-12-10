@@ -5,18 +5,15 @@ require_relative "lib/ErisRubyBackend/version"
 Gem::Specification.new do |spec|
   spec.name = "ErisRubyBackend"
   spec.version = ErisRubyBackend::VERSION
-  spec.authors = ["Toby Groneman"]
-  spec.email = ["toby.groneman@education.nsw.gov.au"]
+  spec.authors = ["theflumphlord"]
 
-  spec.summary = "TODO: Write a short summary, because RubyGems requires one."
-  spec.description = "TODO: Write a longer description or delete this line."
-  spec.homepage = "TODO: Put your gem's website or public repo URL here."
-  spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.2.0"
+  spec.summary = "a backend for my project eris. it is a chat platform like discord, open source and mainly based in picotron"
+  spec.homepage = "https://github.com/theflumphlord/eris/"
+  spec.license = "AGPL-3.0-or-later"
+  spec.required_ruby_version = ">= 4.0.9"
   spec.metadata["allowed_push_host"] = "TODO: Set to your gem server 'https://example.com'"
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "TODO: Put your gem's public repo URL here."
-  spec.metadata["changelog_uri"] = "TODO: Put your gem's CHANGELOG.md URL here."
+  spec.metadata["source_code_uri"] = "https://github.com/theflumphlord/ErisRubyBackend"
 
   # Uncomment the line below to require MFA for gem pushes.
   # This helps protect your gem from supply chain attacks by ensuring
